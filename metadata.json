@@ -1,0 +1,6 @@
+{
+  "name": "ST. A.B.R. Public School | Renukoot, Sonbhadra",
+  "description": "Official website, CBSE Mandatory Public Disclosure portal, and custom administration system for ST. A.B.R. Public School, Renukoot, Sonbhadra, Uttar Pradesh (stabrpublicschool.in).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
